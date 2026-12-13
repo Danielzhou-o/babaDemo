@@ -1,0 +1,27 @@
+# Qt 构建目录
+build/
+build-*/
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+
+# 本机备份与发布产物
+backups/
+deploy/
+dist/
+installer/
+course_design/screenshot_app/assets/
+course_design/screenshot_app/screenshot_harness.exe
+course_design/screenshot_app/*.o
+course_design/screenshot_app/Makefile*
+
+# 编辑器/IDE
+.qtcreator/
+.qtc_clangd/
+.vscode/
+*.autosave
+
+# 系统与临时文件
+Thumbs.db
+desktop.ini
+*.tmp
